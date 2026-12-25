@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "BROKE PARK",
+  "short_name": "BROKE PARK",
+  "description": "An original 18+ Afro-urban animated series. Everybody wants out.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1a1714",
+  "theme_color": "#4b3f63",
+  "categories": ["entertainment"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
