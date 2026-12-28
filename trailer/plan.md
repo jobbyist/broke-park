@@ -11,7 +11,7 @@
 | ElevenLabs flow (Batch 1) | `UH6sUNuZfXMdw3E64gZr` |
 | ElevenLabs flow (backgrounds B2/B3) | `kVy7zzOcBaSNoFdzsmgm` |
 | ElevenLabs flow (Batch 2 video) | `I3nqSRT3ZzEuWaAPyqHr` — **BROKE PARK trailer, Batch 2** |
-| ElevenLabs flow (Batch 3 video) | *(see production log)* — **BROKE PARK trailer, Batch 3** |
+| ElevenLabs flow (Batch 3 video) | `GFbIhKvR0vvalglYeFs4` — **BROKE PARK trailer, Batch 3** |
 
 ### Wiring rule (Batch 2 & 3)
 
@@ -95,4 +95,4 @@ Cel sheets not yet in library (wire via `generation_id` until saved): Mama Thand
 
 ## Kling 4.0 half-price slots
 
-Promotional pool tracked in `production_log.md` — **3** slots remaining after Batch 2; **2** after S07 pass 1.
+Promotional pool tracked in `production_log.md` — **3** slots remaining after Batch 2 (S07 pass 1 not yet charged).

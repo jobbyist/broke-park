@@ -50,9 +50,13 @@ Flow: `I3nqSRT3ZzEuWaAPyqHr` — **BROKE PARK trailer, Batch 2**
 
 | Shot | Status | Local render | Generation ID | Half-price slots remaining |
 |------|--------|--------------|---------------|---------------------------:|
-| S07 General & Mbali | in progress | | | **3** → **2** after S07 pass 1 |
+| S07 General & Mbali | **queued** (flow wired; run blocked on credits) | | | **3** |
 
-Flow: *(assigned after S07 run)* — **BROKE PARK trailer, Batch 3**
+Flow: `GFbIhKvR0vvalglYeFs4` — **BROKE PARK trailer, Batch 3** (node `gRdS3Ae5jHbnXpkyad1M`)
+
+**S07 wiring:** `sheet_general` (`iTXmZWMz5tymWPNBr0FM`) → `@Image1`, `sheet_mbali` (`8FxLsphSWNVAAGXpiDoA`) → `@Image2`, `bg_taxi_rank` (`xG1GYZRJaduvHbKqaTWd`) → `@Image3` · 6 s · 720p · 16:9 · `reference_images` only.
+
+**Blocked:** `creative_run_flow_nodes` returned `out_of_credits` (~5,709 credits estimated; ~4,924 available). [Add credits](https://elevenlabs.io/app/subscription?utm_source=mcp&utm_medium=account_get_usage&utm_campaign=mcp_subscription&utm_content=cursor&mode=switchWorkspace&oobCode=d09cdbaec1334fdda802b7883dd3d37b) then re-run node `gRdS3Ae5jHbnXpkyad1M` on the flow above.
 
 ### Production notes (approval & audio)
 
