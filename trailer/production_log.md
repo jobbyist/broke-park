@@ -1,6 +1,6 @@
 # BROKE PARK trailer — production log
 
-Last synced: 2026-12-28 (Batch 3 · S07 blocked on Starter credits + rate limit)
+Last synced: 2026-12-28 (S07 approved · Batch 3 paused before S08)
 
 ## Kling 4.0 half-price video slots
 
@@ -9,20 +9,19 @@ Last synced: 2026-12-28 (Batch 3 · S07 blocked on Starter credits + rate limit)
 | Promotional pool (initial) | 10 |
 | Used (Batch 1: S04–S06) | 3 |
 | Used (Batch 2: S01, S02, S03 pass 1, S03 pass 2) | 4 |
-| **Remaining** | **3** |
+| Used (Batch 3: S07 pass 1) | 1 |
+| **Remaining** | **2** |
 
 ## ElevenLabs account (Starter)
 
 | | |
 |--|--|
 | Plan | **Starter** |
-| Credits remaining (user, 2026-12-28) | **4,487** |
-| S07 node quote @ **5 s** / 720p / Kling 4.0 | **4,758** credits (**−271** short) |
-| Prior agent estimate @ 6 s (MCP) | ~5,709 credits (not run) |
+| Credits before S07 (user) | **4,487** |
+| **Credits after S07** | *(check ElevenLabs usage page — `account_get_usage` MCP failed at log sync)* |
+| S07 charged run | **4 s** / 720p / Kling 4.0 on `7UibphzJWUgfqxodqc2L` |
 
-**Rate limit (user):** Suspected **23-hour rolling** generation cap; slots refill gradually (~**42 runs/hour**). If the UI refuses the run even after credits are sufficient, wait for the window before retrying S07.
-
-**Half-price MCP video promos:** Earlier MCP estimate showed **0** discounted video slots left (full Kling price applies); pool above is the separate **10× Kling half-price** promotional tracker for this production.
+**Rate limit (user):** 23-hour rolling generation cap (~42 runs/hour gradual refill). Factor in before S08–S10.
 
 ## Batch 1 — completed
 
@@ -53,30 +52,34 @@ Flow: `kVy7zzOcBaSNoFdzsmgm` — **BROKE PARK trailer — backgrounds Batch 2**
 |------|--------|--------------|---------------|---------|-------|
 | S01 Minibus taxi | **Approved (Placeholder)** | `renders/batch_2/S01_pass1.mp4` | `NqcoDB6YwkDoQcSllEBk` | `AqaWBRvmVrMSnXRvMB16` | Flag: final retake needs real SA minibus taxi |
 | S02 Mama Thandi | **Approved** | *(repo pending)* `renders/batch_2/S02_pass1.mp4` | `Ggan6iFjFVkRBWbCW7nh` | `eVDP5W58ijvbPdAvr4M9` | 1280×720 · `reference_images` wiring |
-| S03 Bra G | **Approved** | `renders/batch_2/S03_pass2.mp4` | `odNUHIrL9Ed9wECUIH0w` | `GggTiIHIqM11035gBPG3` | 1280×720 · **mute baked AAC** in edit · rejected pass 1 `OpMMzKlMrEDAdXG9cMEw` (684×1372) deleted |
+| S03 Bra G | **Approved** | `renders/batch_2/S03_pass2.mp4` | `odNUHIrL9Ed9wECUIH0w` | `GggTiIHIqM11035gBPG3` | 1280×720 · **mute baked AAC** in edit |
 
 Flow: `I3nqSRT3ZzEuWaAPyqHr` — **BROKE PARK trailer, Batch 2**
 
-**Half-price slots after Batch 2:** **3**
+## Batch 3 — in progress (S07 done)
 
-## Batch 3 — in progress
-
-| Shot | Status | Local render | Generation ID | Half-price slots remaining |
-|------|--------|--------------|---------------|---------------------------:|
-| S07 General & Mbali | **blocked** (credits + possible rate limit) | | | **3** |
+| Shot | Status | Local render | Generation ID | Session | Half-price slots remaining |
+|------|--------|--------------|---------------|---------|---------------------------:|
+| S07 General & Mbali | **Approved** | `renders/batch_3/S07_pass1.mp4` | `7UibphzJWUgfqxodqc2L` | `tcTw5EvGPfUUL46hlPoy` | **2** |
+| S08 Kyle / Jessica / Professor | not started | | | | |
+| S09 Alley chase | not started | | | | |
+| S10 Rooftop | not started | | | | |
 
 Flow: `GFbIhKvR0vvalglYeFs4` — **BROKE PARK trailer, Batch 3** (node `gRdS3Ae5jHbnXpkyad1M`)
 
-**S07 wiring:** `sheet_general` (`iTXmZWMz5tymWPNBr0FM`) → `@Image1`, `sheet_mbali` (`8FxLsphSWNVAAGXpiDoA`) → `@Image2`, `bg_taxi_rank` (`xG1GYZRJaduvHbKqaTWd`) → `@Image3` · **5 s** (prompt Shot 2 **3→5 s**) · 720p · 16:9 · `reference_images` only.
+### S07 (locked)
 
-**Blocked (2026-12-28):** Node UI quotes **4,758** credits; balance **4,487**. Need **≥271** more credits **or** a shorter duration pass (e.g. **4 s**) once re-estimated under balance. [Upgrade / credits](https://elevenlabs.io/app/subscription?utm_source=mcp&utm_medium=account_get_usage&utm_campaign=mcp_subscription&utm_content=cursor&mode=switchWorkspace&oobCode=d09cdbaec1334fdda802b7883dd3d37b). Cloud-agent ElevenLabs MCP auth also failed this session — runs must be from the [flow canvas](https://elevenlabs.io/app/flows/GFbIhKvR0vvalglYeFs4) until Integrations are fixed.
-
-**When unblocked:** Run `gRdS3Ae5jHbnXpkyad1M` → save `renders/batch_3/S07_pass1.mp4` → confirm 1280×720 → log credits charged & balance → **2** half-price slots left.
+- **Rendered:** **4 s** · 720p · 16:9 · **1280×720** verified (`ffprobe` ~4.04 s).
+- **Wiring:** `reference_images` — General → Mbali → `bg_taxi_rank` (asset IDs in `plan.md`).
+- **Prompt timings (4 s pass):** Shot 1 **0–2 s**; Shot 2 **2–4 s** (flow text).
+- **Edit:** **Mute baked AAC**; VO/lines from cue sheet (`Sizwe` + `Stacy`).
+- **Approval:** User sign-off 2026-12-28 — General/Mbali hard cut clean in browser.
 
 ### Production notes (approval & audio)
 
 - **S04** (`trailer/renders/batch_1/S04_pass1.mp4`): **Final Approved** — **KEEP AUDIO** in master.
-- **S01** (`trailer/renders/batch_2/S01_pass1.mp4`): **Approved (Placeholder)** — timing/credits only; retake with Toyota Quantum / Siyaya minibus.
-- **S03** (`trailer/renders/batch_2/S03_pass2.mp4`): **Approved** — Kling baked AAC must be **muted**; dialogue from ElevenLabs cue sheet only.
+- **S01** (`trailer/renders/batch_2/S01_pass1.mp4`): **Approved (Placeholder)** — retake with Toyota Quantum / Siyaya minibus.
+- **S03** (`trailer/renders/batch_2/S03_pass2.mp4`): **Approved** — mute baked AAC; dialogue from cue sheet.
+- **S07** (`trailer/renders/batch_3/S07_pass1.mp4`): **Approved** — mute baked AAC; dialogue from cue sheet.
 
-**Next:** S07 pass 1 — await visual review before S08.
+**Next:** Pause — decide plan for **S08, S09, S10** (credits, duration, rate limit).
