@@ -1,6 +1,6 @@
 # BROKE PARK trailer — production log
 
-Last synced: 2026-12-28 (ElevenLabs + repo)
+Last synced: 2026-12-28 (Batch 2 complete · Batch 3 started)
 
 ## Kling 4.0 half-price video slots
 
@@ -8,8 +8,8 @@ Last synced: 2026-12-28 (ElevenLabs + repo)
 |--------|------:|
 | Promotional pool (initial) | 10 |
 | Used (Batch 1: S04–S06) | 3 |
-| Used (Batch 2: S01 pass 1) | 1 |
-| **Remaining** | **6** |
+| Used (Batch 2: S01, S02, S03 pass 1, S03 pass 2) | 4 |
+| **Remaining** | **3** |
 
 ## Batch 1 — completed
 
@@ -34,19 +34,30 @@ Flow: `kVy7zzOcBaSNoFdzsmgm` — **BROKE PARK trailer — backgrounds Batch 2**
 | `backgrounds/bg_alley.png` | `XnvpOCVK9LcYUkc6zTt8` | Narrow alley |
 | `backgrounds/bg_rooftop_dusk.png` | `Dt15LfDIx9n4zf2hqDOM` | Rooftop dusk / skyline |
 
-## Batch 2 — in progress
+## Batch 2 — **completed**
+
+| Shot | Status | Local render | Generation ID | Session | Notes |
+|------|--------|--------------|---------------|---------|-------|
+| S01 Minibus taxi | **Approved (Placeholder)** | `renders/batch_2/S01_pass1.mp4` | `NqcoDB6YwkDoQcSllEBk` | `AqaWBRvmVrMSnXRvMB16` | Flag: final retake needs real SA minibus taxi |
+| S02 Mama Thandi | **Approved** | *(repo pending)* `renders/batch_2/S02_pass1.mp4` | `Ggan6iFjFVkRBWbCW7nh` | `eVDP5W58ijvbPdAvr4M9` | 1280×720 · `reference_images` wiring |
+| S03 Bra G | **Approved** | `renders/batch_2/S03_pass2.mp4` | `odNUHIrL9Ed9wECUIH0w` | `GggTiIHIqM11035gBPG3` | 1280×720 · **mute baked AAC** in edit · rejected pass 1 `OpMMzKlMrEDAdXG9cMEw` (684×1372) deleted |
+
+Flow: `I3nqSRT3ZzEuWaAPyqHr` — **BROKE PARK trailer, Batch 2**
+
+**Half-price slots after Batch 2:** **3**
+
+## Batch 3 — in progress
 
 | Shot | Status | Local render | Generation ID | Half-price slots remaining |
 |------|--------|--------------|---------------|---------------------------:|
-| S01 Minibus taxi | **Approved (Placeholder)** | `renders/batch_2/S01_pass1.mp4` | `NqcoDB6YwkDoQcSllEBk` | **6** |
-| S02 Mama Thandi | not started | | | |
-| S03 Bra G | not started | | | |
+| S07 General & Mbali | in progress | | | **3** → **2** after S07 pass 1 |
 
-Flow: `I3nqSRT3ZzEuWaAPyqHr` — **BROKE PARK trailer, Batch 2** (node `48bge74XogxAX97wngYz`, session `AqaWBRvmVrMSnXRvMB16`)
+Flow: *(assigned after S07 run)* — **BROKE PARK trailer, Batch 3**
 
 ### Production notes (approval & audio)
 
-- **S04** (`trailer/renders/batch_1/S04_pass1.mp4`): **Final Approved** — canonical cut is the original **4.0s Claude render without the jacket hood** (replaces prior Kling hooded pass). **KEEP AUDIO** on this shot in the master: it already includes Oga4’s dialogue and background SFX.
-- **S01** (`trailer/renders/batch_2/S01_pass1.mp4`): **Approved (Placeholder)** — locked for edit timing and credit preservation only. **Flag:** final production retake or edit **must** use a **real-life South African minibus taxi** (Toyota Quantum / Siyaya style), not a generic van, for local authenticity.
+- **S04** (`trailer/renders/batch_1/S04_pass1.mp4`): **Final Approved** — **KEEP AUDIO** in master.
+- **S01** (`trailer/renders/batch_2/S01_pass1.mp4`): **Approved (Placeholder)** — timing/credits only; retake with Toyota Quantum / Siyaya minibus.
+- **S03** (`trailer/renders/batch_2/S03_pass2.mp4`): **Approved** — Kling baked AAC must be **muted**; dialogue from ElevenLabs cue sheet only.
 
-**Next:** S02 Mama Thandi — not started (run after log sync).
+**Next:** S07 pass 1 — await visual review before S08.
