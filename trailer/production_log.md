@@ -8,7 +8,7 @@ Last synced: 2026-12-28 (ElevenLabs + repo)
 |--------|------:|
 | Promotional pool (initial) | 10 |
 | Used (Batch 1: S04–S06) | 3 |
-| **Remaining (before Batch 2 S01)** | **7** |
+| **Remaining (after Batch 2 S01 pass 1)** | **6** |
 
 ## Batch 1 — completed
 
@@ -37,8 +37,10 @@ Flow: `kVy7zzOcBaSNoFdzsmgm` — **BROKE PARK trailer — backgrounds Batch 2**
 
 | Shot | Status | Local render | Generation ID | Half-price slots remaining |
 |------|--------|--------------|---------------|---------------------------:|
-| S01 Minibus taxi | *pending* | | | 7 → after pass: **6** |
+| S01 Minibus taxi | **pass 1 done — awaiting visual review** | `renders/batch_2/S01_pass1.mp4` | `NqcoDB6YwkDoQcSllEBk` | **6** |
 | S02 Mama Thandi | not started | | | |
 | S03 Bra G | not started | | | |
 
-Flow: *(pending)* — **BROKE PARK trailer, Batch 2**
+Flow: `I3nqSRT3ZzEuWaAPyqHr` — **BROKE PARK trailer, Batch 2** (node `48bge74XogxAX97wngYz`, session `AqaWBRvmVrMSnXRvMB16`)
+
+**Stop:** Do not run S02 or S03 until S01 pass 1 is approved.
